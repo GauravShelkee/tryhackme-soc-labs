@@ -31,3 +31,9 @@ I completed the Splunk Exploring SPL room on TryHackMe. I used Splunk to search 
 
 ![Splunk Exploring SPL room completed at 100%](splunk-completion.png)
 
+### Exploring Wazuh — Completed (100%)
+
+Completed the TryHackMe Wazuh room. Practiced launching a Wazuh server, installing agents, reviewing configuration and vulnerability assessments, and exploring log collection and reporting.
+
+![Exploring Wazuh room completion](exploring-wazuh.png)
+
